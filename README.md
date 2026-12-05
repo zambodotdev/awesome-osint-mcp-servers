@@ -71,7 +71,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 - 📦🆓 [Companies House MCP](https://github.com/stefanoamorelli/companies-house-mcp) — 38 tools over the UK Companies House API: company and officer search, profiles, filing history and documents, charges, insolvency, PSC/beneficial ownership and disqualifications. Free API key required. AGPL-3.0.
 - 💰 [Reestri](https://apify.com/reestri) — Public company registers of Georgia (country) and Armenia: NAPR company lookup and person-to-companies search, Armenian state register with official beneficial-owner declarations (BODS) and public-contract exposure, plus a one-call screen across Georgia, Armenia and Moldova. Remote streamable-HTTP MCP via Apify, pay per lookup.
 
-- 🆓💰 [Zambo](https://github.com/zambodotdev/zambo-mcp) — Zero-auth MCP execution layer with 120 tools across 17 products, including lead research (leadsignal) and market-intelligence tools. Free 20 calls/tool/day, no account; paid Day Pass and monthly tiers.
+- 🆓💰 [Zambo](https://github.com/zambodotdev/zambo-mcp) — MCP execution layer with 153 tools, including lead research (leadsignal) and market-intelligence tools. Free trial: 72 hours from the first successful work tool, no card, no account; then a $0.99 Day Pass or the $29 Zambo Pass.
 
 ## Public Records & Compliance
 
